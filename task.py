@@ -102,7 +102,7 @@ from matplotlib.font_manager import list_fonts
 #         print(f"{key} средний балл: {round(sum(value) / len(value), 2)}")
 #         if 2 not in value:
 #             without2.append(key)
-#         if dic[key] == max_grade: #TODO: исправить для учеников(исправил)
+#         if dic[key] == max_grade:
 #             max_grade_students.append(key)
 #         count5student = value.count(5)
 #         if count5student > grade5:
@@ -304,7 +304,7 @@ from matplotlib.font_manager import list_fonts
 # 8. Создать текстовый файл "trainings.txt":
 # Проанализировать файл и вывести статистику:
 # 1. Общее число часов тренировок
-# 2. Суммарное кол-во тренировок для каждого дня недели #TODO за понедель .... вторник.... (исправил)
+# 2. Суммарное кол-во тренировок для каждого дня недели
 # 3. Среднее кол-во часов в каждый день недели #TODO (исправил)
 # 4. Самый продуктивный день недели #TODO (исправил)
 # 6. "Дни лени" (когда 0 часов)
@@ -517,7 +517,7 @@ from matplotlib.font_manager import list_fonts
 #         else:
 #             print("Успешно изменено")
 #
-#     elif users_choice == 6: #TODO не работает
+#     elif users_choice == 6:
 #         users_find_key = input("Введите ключ для поиска: ")
 #         users_find_val = input("Найти min или max? ")
 #         lst = []
